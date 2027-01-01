@@ -1,0 +1,10 @@
+FIGURE GUIDE
+Page numbers refer to the illustrated PDF.
+Figure 1 | PDF p. 1 | Introduction | LIS methods and financial decision support | figures/figure_01.png
+Figure 2 | PDF p. 3 | A. Disney’s IP and Legal Risk Management: A Financial Perspective | Illustrative IP risk scenarios | figures/figure_02.png
+Figure 3 | PDF p. 56 | B. LIS Skills Supporting Corporate Finance and Legal Teams | Evidence and financial assumptions | figures/figure_03.png
+Figure 4 | PDF p. 107 | C. Copyright/Trademark and Business Operations | Cross-platform targeted advertisements (US 2011/0055012 A1, Fig. 2) | figures/figure_04.png
+Figure 5 | PDF p. 108 | C. Copyright/Trademark and Business Operations | Virtual-world positioning example (US 9,770,661 B2, Fig. 3) | figures/figure_05.png
+Figure 6 | PDF p. 165 | D. SWOT Analysis: Disney’s Legal/IP Landscape | Illustrative SWOT considerations | figures/figure_06.png
+Figure 7 | PDF p. 427 | E. Application to Disney Korea: Pathways for LIS Graduates | Example portfolio for a first finance role | figures/figure_07.png
+Figure 8 | PDF p. 431 | Conclusion | Proposed review sequence | figures/figure_08.png
